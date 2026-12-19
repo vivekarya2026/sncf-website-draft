@@ -25,7 +25,7 @@ h1 em,h2 em,h3 em,.hs em,.statement em,.pg-hero h1 em,.pg-h2 em,.pg-cta2-in h2 e
 /* reading text */
 body{line-height:1.6;letter-spacing:0}
 p{line-height:1.65}
-.hero-r2 .trust{max-width:44ch;font-size:clamp(1.0625rem,1rem + .35vw,1.1875rem);line-height:1.55;font-weight:400}
+.hero-r2 .trust{max-width:62ch;font-size:clamp(1.0625rem,1rem + .35vw,1.1875rem);line-height:1.55;font-weight:400}
 .sec-lead{font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.6;max-width:38ch}
 .pg-lede{font-size:clamp(1.125rem,1.05rem + .35vw,1.25rem);line-height:1.6}
 .hero-r2 .trust,.sec-lead,.pg-lede,.pg-cta2-in p{text-wrap:balance}
@@ -33,3 +33,7 @@ h1,h2,h3{text-wrap:balance}
 .tag{font-family:var(--sans)}
 [style*="mono"],.pc-k,.pcard-k,.nvc-k{font-weight:600}
 @media(max-width:480px){.eyebrow{font-size:.75rem;letter-spacing:.06em}.hero-r2 .hs{font-size:clamp(2rem,1.2rem + 4vw,2.5rem)}}
+/* closing card panel is light: emphasised word stays royal, not the dark-area pale blue */
+.cta2-in h2 em,.cta2-in em{color:var(--em-c)}
+/* closing card heading: two lines, "Let kindness / bring us together" */
+.cta2-in h2{max-width:none;font-size:clamp(2rem,1.1rem + 2.2vw,3.25rem);line-height:1.08;text-wrap:balance}

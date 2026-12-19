@@ -123,10 +123,10 @@
     var frame = sec.querySelector('.why-frame'), inner = sec.querySelector('.why-in'); if (!frame) return;
     var clip = function (k) { var a = (k * 14).toFixed(2), b = (k * 6).toFixed(2); return 'inset(' + a + '% ' + b + '% ' + a + '% ' + b + '% round ' + (k * 34).toFixed(1) + 'px)'; };
     var enterK = 1, exitK = 0;
-    var apply = function () { var k = Math.max(enterK, exitK); frame.style.clipPath = clip(k); frame.style.webkitClipPath = clip(k); if (inner) inner.style.opacity = String(Math.max(0, 1 - Math.max(enterK * 1.2, exitK * 1.6))); };
+    var apply = function () { var k = Math.max(enterK, exitK); frame.style.clipPath = clip(k); frame.style.webkitClipPath = clip(k); if (inner) inner.style.opacity = String(Math.max(0, 1 - enterK * 1.2)); };
     apply();
     var a = ST.create({ trigger: sec, start: 'top 95%', end: 'top top', scrub: true, onUpdate: function (s) { enterK = 1 - s.progress; apply(); } });
-    var b = ST.create({ trigger: sec, start: 'top top', end: '+=120%', onUpdate: function (s) { exitK = Math.max(0, (s.progress - 0.82) / 0.18); apply(); } });
+    var b = ST.create({ trigger: sec, start: 'top top', end: '+=190%', onUpdate: function (s) { exitK = Math.max(0, (s.progress - 0.68) / 0.32); apply(); } });
     return function () { a.kill(); b.kill(); frame.style.clipPath = ''; frame.style.webkitClipPath = ''; if (inner) inner.style.opacity = ''; };
   });
 

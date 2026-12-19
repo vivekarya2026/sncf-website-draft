@@ -425,8 +425,8 @@
     (function () {
       var sec = $('#why-sewa'), lit = $('.lit', sec || document); if (!sec || !lit) return;
       var sp; try { sp = window.SplitText.create(lit, { type: 'words', wordsClass: 'w' }); } catch (e) { return; }
-      var tl = G.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: sec, start: 'top top', end: desktop ? '+=120%' : '+=100%', pin: true, refreshPriority: 1, scrub: 0.5, anticipatePin: 1 } });
-      tl.fromTo(sp.words, { opacity: 0.55 }, { opacity: 1, stagger: 0.1, duration: 0.3 }).to({}, { duration: 0.6 });
+      var tl = G.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: sec, start: 'top top', end: desktop ? '+=190%' : '+=100%', pin: true, refreshPriority: 1, scrub: 0.5, anticipatePin: 1 } });
+      tl.fromTo(sp.words, { opacity: 0.55 }, { opacity: 1, stagger: 0.1, duration: 0.3 }).to({}, { duration: desktop ? 2.6 : 0.6 });
       return function () { sp.revert(); };
     })();
 
