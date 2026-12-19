@@ -1,0 +1,35 @@
+/* Round 18: calmer type. Archivo kept for headings but lighter, normal width and looser.
+   Emphasised words (the em inside a heading) use Newsreader italic. Labels move from mono to Inter. */
+@font-face{font-family:"Newsreader";src:url(fonts/Newsreader-italic-latin.woff2?v=r18) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+:root{--mono:"Inter",system-ui,sans-serif;--serif:"Newsreader",Georgia,"Times New Roman",serif;--eyebrow-font:var(--sans)}
+/* width: normal everywhere */
+h1,h2,h3,.h2s,.h3s,.statement,.stat,.fig-n,.fc-num,.award-t,.cc-title,.lit,.pr-title,.hero-r2 .hs,.sc-title,.xc-title,.nvc-fig,.nvc h3,
+.pg-hero h1,.pg-h2,.pg-h3,.pg-num,.pg-card-body h3,.pg-row-t,.pg-step h3,.pg-cta2-in h2,.last-date-text,.lg-quote blockquote p,.wm-item,.wm-line{font-stretch:100%}
+/* headings */
+h1,.pg-hero h1{font-weight:700;letter-spacing:-.025em;line-height:1.04}
+h2,.h2s,.pg-h2,.statement,.hero-r2 .hs,.pg-cta2-in h2,.last-date-text{font-weight:700;letter-spacing:-.022em;line-height:1.1}
+h3,.h3s,.cc-title,.pr-title,.xc-title,.nvc h3,.pg-card-body h3,.pg-row-t,.pg-step h3,.pg-h3,.award-t{font-weight:700;letter-spacing:-.015em;line-height:1.2}
+.stat,.fig-n,.fc-num,.nvc-fig,.pg-num{font-weight:700;letter-spacing:-.03em}
+.hero-r2 .hs{font-size:clamp(2.5rem,1.7rem + 3.2vw,4.5rem);line-height:1.08}
+/* emphasised word: Newsreader italic in royal blue (pale sky blue on dark areas) */
+@font-face{font-family:"Caveat";src:url(fonts/Caveat-latin.woff2?v=r19) format("woff2");font-weight:500 700;font-style:normal;font-display:swap}
+:root{--hand:"Caveat","Segoe Print","Bradley Hand",cursive;--em-c:#034EA1;--em-c-dark:#8FD0F2}
+h1 em,h2 em,h3 em,.hs em,.statement em,.pg-hero h1 em,.pg-h2 em,.pg-cta2-in h2 em,.pg-cta h2 em,.why-frame em,.last-date-text em{
+  font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.08em;letter-spacing:-.01em;line-height:1;color:var(--em-c);padding-right:.04em}
+.impact em,.why em,.stories em,.hs em,.cta2 em,.pg-cta2-in em,.pg-cta em,.on-dark em{color:var(--em-c-dark)}
+/* labels: Inter, not mono */
+.mono,.eyebrow,.foot-cols h3,.fig-l,.stat-l,[class*="eyebrow"]{font-family:var(--sans);font-weight:600;letter-spacing:.1em}
+.eyebrow{font-size:.8125rem}
+.eyebrow,.mono{color:var(--ink-70)}.eyebrow{color:var(--ink)}
+.impact .eyebrow,.stories .eyebrow,.eyebrow-w{color:#fff}
+/* reading text */
+body{line-height:1.6;letter-spacing:0}
+p{line-height:1.65}
+.hero-r2 .trust{max-width:44ch;font-size:clamp(1.0625rem,1rem + .35vw,1.1875rem);line-height:1.55;font-weight:400}
+.sec-lead{font-size:clamp(1.0625rem,1rem + .3vw,1.1875rem);line-height:1.6;max-width:38ch}
+.pg-lede{font-size:clamp(1.125rem,1.05rem + .35vw,1.25rem);line-height:1.6}
+.hero-r2 .trust,.sec-lead,.pg-lede,.pg-cta2-in p{text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.tag{font-family:var(--sans)}
+[style*="mono"],.pc-k,.pcard-k,.nvc-k{font-weight:600}
+@media(max-width:480px){.eyebrow{font-size:.75rem;letter-spacing:.06em}.hero-r2 .hs{font-size:clamp(2rem,1.2rem + 4vw,2.5rem)}}
