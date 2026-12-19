@@ -48,7 +48,7 @@
       boost += (Math.max(-5, Math.min(6, v / 380)) - boost) * Math.min(1, dt * 8);
       rows.forEach(function (row) {
         var st = row.__mq; if (!st || !st.vis) return;
-        var target = (st.hover || (root.classList.contains('motion-paused') && row.closest('#top'))) ? 0 : (1 + boost) * (1 - (window.sncfFlowHold || 0));
+        var target = (st.hover || (root.classList.contains('motion-paused') && row.closest('#top'))) ? 0 : (1 + boost) * (row.closest('#top') ? (1 - (window.sncfFlowHold || 0)) : 1);
         st.k = (st.k === undefined ? 1 : st.k); st.k += (target - st.k) * Math.min(1, dt * 6);
         st.x -= st.dir * st.k * st.speed * dt;
         while (st.x <= -st.w) st.x += st.w;
